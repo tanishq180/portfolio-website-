@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#0b0f14"/>
+  <rect x="2" y="2" width="60" height="60" rx="12" fill="none" stroke="#232b36" stroke-width="2"/>
+  <text x="32" y="42" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="28" fill="#eef1f5">T<tspan fill="#ffb454">J</tspan></text>
+</svg>

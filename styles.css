@@ -224,12 +224,14 @@ body {
   outline-offset: 3px;
 }
 
-/* Hero Resume Action */
+/* Hero Actions */
 .hero-actions {
   margin-top: clamp(16px, 2.5vh, 22px);
   display: flex;
   justify-content: center;
   align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
 }
 
 .hero-actions .btn {
@@ -238,6 +240,11 @@ body {
   -webkit-backdrop-filter: blur(12px);
   padding: 9px 18px;
   flex: 0 0 auto;
+  cursor: pointer;
+}
+
+.hero-actions .btn.primary {
+  background: var(--amber);
 }
 
 /* Mobile hint */

@@ -65,6 +65,16 @@
     });
   });
 
+  // Hero CTA to open Projects panel
+  const heroProjectsBtn = document.getElementById('heroProjectsBtn');
+  const projectsTab = document.getElementById('tab-projects');
+  if (heroProjectsBtn && projectsTab) {
+    heroProjectsBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      openTab(projectsTab);
+    });
+  }
+
   // Panel Close Buttons
   closeBtns.forEach((btn) => {
     btn.addEventListener('click', (e) => {
